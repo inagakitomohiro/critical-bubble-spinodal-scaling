@@ -1,0 +1,8 @@
+action percentage change 21.133099094932795
+y2 percentage change 8.741300641177773
+neg_abs percentage change -23.86077972691456
+pair 0 q2 0.1810375070639485 second moments [np.float64(5.9726915007684065), np.float64(6.322843618742069)]
+increase (%) 5.862551546963601
+pair 1 q2 0.2186062326010434 second moments [np.float64(5.874859791421482), np.float64(6.457401892439534)]
+increase (%) 9.915846874655365
+Figure 5 checks passed.

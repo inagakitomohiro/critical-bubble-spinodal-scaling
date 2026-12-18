@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite the Zenodo record for this release using its version DOI.
+type: software
+title: 'Shape Modes of Critical Bubbles near a Spinodal: Computational Code and Numerical Data'
+version: 1.0.0
+authors:
+- family-names: Inagaki
+  given-names: Tomohiro
+  affiliation: Hiroshima University
+- family-names: Murakami
+  given-names: Yuko
+  affiliation: Hiroshima University
+keywords:
+- critical bubbles
+- spinodal
+- shape modes
+- perturbation theory
+- thermal nucleation
+- radial eigenfunctions
+- numerical analysis
+abstract: Python solvers, symbolic checks, numerical tables and plots for the response of localized
+  radial modes of critical bubbles near a spinodal. The code compares eigenvalue shifts with changes
+  in normalized radial densities.

@@ -1,0 +1,28 @@
+{
+  "title": "Shape Modes of Critical Bubbles near a Spinodal: Computational Code and Numerical Data",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Inagaki, Tomohiro",
+      "affiliation": "Hiroshima University"
+    },
+    {
+      "name": "Murakami, Yuko",
+      "affiliation": "Hiroshima University"
+    }
+  ],
+  "keywords": [
+    "critical bubbles",
+    "spinodal",
+    "shape modes",
+    "perturbation theory",
+    "thermal nucleation",
+    "radial eigenfunctions",
+    "numerical analysis"
+  ],
+  "description": "<p>Python solvers, symbolic checks, numerical tables and plots for the response of localized radial modes of critical bubbles near a spinodal. The code compares eigenvalue shifts with changes in normalized radial densities.</p><p>This release accompanies the article <em>Shape Modes of Critical Bubbles near a Spinodal: Vanishing First-Order Shift of the Scaled Eigenvalue and First-Order Deformation of the Eigenfunction</em>. It includes the results for Tables 1–3 and Figures 1–5. In three dimensions, two finite quartic couplings yield equal scaled eigenvalues and relative decay lengths, while the scaled mean-square radius increases by 5.86%.</p><p>See README.md for reproduction instructions. The MIT license applies to Python and shell source files only. Data, figures, numerical outputs and documentation are licensed under CC BY 4.0. See LICENSE.txt for scope.</p>"
+}
