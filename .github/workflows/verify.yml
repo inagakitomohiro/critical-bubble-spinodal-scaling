@@ -1,0 +1,38 @@
+name: Verify results
+'on':
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify reference files
+        run: sha256sum --check SHA256SUMS
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Check reference results and regenerate all figures
+        working-directory: computation
+        run: |
+          python verify_results.py
+          python figures.py
+          (cd spatial && python plot.py)
+      - name: Recompute from scratch on manual runs
+        if: github.event_name == 'workflow_dispatch'
+        working-directory: computation
+        run: |
+          sh reproduce.sh
+          python verify_results.py
